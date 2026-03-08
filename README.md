@@ -120,6 +120,16 @@ npm install
 npm run dev
 ```
 
+### Common startup fix (Mongo URI undefined)
+If you see `MongoDB connection failed: ... uri ... got "undefined"`, create `server/.env` first:
+
+```bash
+cd server
+cp .env.example .env
+```
+
+The server now also falls back to `mongodb://127.0.0.1:27017/alumnet` when `MONGO_URI` is missing.
+
 The frontend runs on `http://localhost:5173` and expects backend API on `http://localhost:5000/api`.
 
 ## Run Step-by-Step
